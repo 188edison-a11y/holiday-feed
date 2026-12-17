@@ -1,0 +1,47 @@
+name: Sync holiday calendars
+on:
+  schedule:
+    - cron: '17 19 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '*.py'
+      - 'consumer/pull.py'
+      - '.github/workflows/sync.yml'
+
+permissions:
+  contents: write
+concurrency:
+  group: holiday-publication
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - name: Read published calendars
+        id: build
+        run: python3 build.py
+      - name: Check data and regression cases
+        run: python3 test.py
+      - name: Commit verified changes
+        shell: bash
+        run: |
+          git add -- public/v1/
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Refresh calendars and record successful checks"
+            git push origin HEAD:main
+          fi
+      - name: Report sources still using their previous copy
+        if: steps.build.outputs.partial == 'true'
+        run: |
+          echo "::error::At least one source failed. Check the fetch log. Previous data retained where available."
+          exit 1

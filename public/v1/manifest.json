@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "version": "2026-12-17",
+  "verifiedOn": "2026-12-17",
+  "regions": {
+    "CN": {
+      "2026": {
+        "source": "https://raw.githubusercontent.com/NateScarlet/holiday-cn/master/2026.json",
+        "verifiedOn": "2026-12-17"
+      },
+      "2027": {
+        "source": "https://raw.githubusercontent.com/NateScarlet/holiday-cn/master/2027.json",
+        "verifiedOn": "2026-12-17"
+      }
+    },
+    "HK": {
+      "2026": {
+        "source": "https://www.1823.gov.hk/common/ical/tc.ics",
+        "verifiedOn": "2026-12-17"
+      },
+      "2027": {
+        "source": "https://www.1823.gov.hk/common/ical/tc.ics",
+        "verifiedOn": "2026-12-17"
+      }
+    },
+    "JP": {
+      "2026": {
+        "source": "https://www8.cao.go.jp/chosei/shukujitsu/syukujitsu.csv",
+        "verifiedOn": "2026-12-17"
+      },
+      "2027": {
+        "source": "https://www8.cao.go.jp/chosei/shukujitsu/syukujitsu.csv",
+        "verifiedOn": "2026-12-17"
+      }
+    },
+    "SG": {
+      "2026": {
+        "source": "https://www.mom.gov.sg/employment-practices/public-holidays",
+        "verifiedOn": "2026-12-17"
+      },
+      "2027": {
+        "source": "https://www.mom.gov.sg/employment-practices/public-holidays",
+        "verifiedOn": "2026-12-17"
+      }
+    },
+    "TW": {
+      "2026": {
+        "source": "https://raw.githubusercontent.com/ruyut/TaiwanCalendar/master/data/2026.json",
+        "verifiedOn": "2026-12-17"
+      },
+      "2027": {
+        "source": "https://raw.githubusercontent.com/ruyut/TaiwanCalendar/master/data/2027.json",
+        "verifiedOn": "2026-12-17"
+      }
+    }
+  },
+  "files": {
+    "calendar.json": "92c6b0dc8af2060d330773712ea768d152cc8035e101a831739a67cb844b0872",
+    "CN/2026/single.json": "6a5df117c27492261226c387bb9b96fdfa0cb0944b538cf665881095da1200b1",
+    "CN/2026/double.json": "fe7665ce0d0468ba24e960b2171af73f6a7704d29fe33afe0dce5784bbe62eac",
+    "CN/2027/single.json": "a8e9c34222653a7aa983f298b33ed18b00564c1d0fb099bd3bf7c181f507fe69",
+    "CN/2027/double.json": "72d6ba3458d264975ea66ca365b43a528abb5f9748c2e7ee6f280cbdb058d1af",
+    "HK/2026/single.json": "61a7b222fe5f3c3609491b6345d71d9af6ac9f1ca4c3ede963b51266e91537f1",
+    "HK/2026/double.json": "9dafb93e19c5dd9525d3f0d07db599f43e8b017462c8884cbf8e9ffa51deb335",
+    "HK/2027/single.json": "71b8fda39746810db2444dabe18d027cdab1a5230b1ae674550c7eb605e53f07",
+    "HK/2027/double.json": "cd3ec71d618dcf937f31ebcad3ea7792fb0173c920e5653d9471c4c5d215aa1d",
+    "JP/2026/single.json": "7f8d1ec24a05c3a37b358547500da2c46bc5024a25ebe3fb8154564e68ce4527",
+    "JP/2026/double.json": "9fb810ecb24f0bfc5acd6d3f24030d345fcdb863d82707510467b596f265cbae",
+    "JP/2027/single.json": "f69712fecdab5afc3eb93a32de7179cab5056ff5254c4a7e116f8837917f013f",
+    "JP/2027/double.json": "6a90696af5f1f4e9e51e74d599177fb7f86d4b0e5db450cc05b765e070208c6a",
+    "SG/2026/single.json": "c1b845c2912226a818f624e1dc0d7c48594eaf1758e91a51f845b71290b5b580",
+    "SG/2026/double.json": "77c0c6c13941780599a93e92df216bd633c9310d0ec70b318f55fcab59b7c94e",
+    "SG/2027/single.json": "99a5b6377565cbc923c546910406bdffe6dbf2b787cd0957abed9e93bcba5135",
+    "SG/2027/double.json": "7c6f16be51dff991f81877adc50fd2b1949cc05d77e9f6dbac875438de819578",
+    "TW/2026/single.json": "c0e8c7dd01aa30aacf8f4acf8332d69603cf93afc2971e28680b8e1058de7e7a",
+    "TW/2026/double.json": "9d453bc046f26bbfa81441ca401d7831d7f81888616cd5ea42a6c7933d58133b",
+    "TW/2027/single.json": "14c2dd86797eb1088569c0a7ec679eccf907aab99c3f600f821722aeb8b91e08",
+    "TW/2027/double.json": "ed0a516221a1fa8345a1da5cff45ea95ec58a1a62046a02151ac6c882606581d"
+  }
+}
