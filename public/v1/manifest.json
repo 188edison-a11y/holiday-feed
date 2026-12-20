@@ -1,61 +1,61 @@
 {
   "schema": 1,
-  "version": "2026-12-17",
-  "verifiedOn": "2026-12-17",
+  "version": "2026-12-21",
+  "verifiedOn": "2026-12-21",
   "regions": {
     "CN": {
       "2026": {
         "source": "https://raw.githubusercontent.com/NateScarlet/holiday-cn/master/2026.json",
-        "verifiedOn": "2026-12-17"
+        "verifiedOn": "2026-12-21"
       },
       "2027": {
         "source": "https://raw.githubusercontent.com/NateScarlet/holiday-cn/master/2027.json",
-        "verifiedOn": "2026-12-17"
+        "verifiedOn": "2026-12-21"
       }
     },
     "HK": {
       "2026": {
         "source": "https://www.1823.gov.hk/common/ical/tc.ics",
-        "verifiedOn": "2026-12-17"
+        "verifiedOn": "2026-12-21"
       },
       "2027": {
         "source": "https://www.1823.gov.hk/common/ical/tc.ics",
-        "verifiedOn": "2026-12-17"
+        "verifiedOn": "2026-12-21"
       }
     },
     "JP": {
       "2026": {
         "source": "https://www8.cao.go.jp/chosei/shukujitsu/syukujitsu.csv",
-        "verifiedOn": "2026-12-17"
+        "verifiedOn": "2026-12-21"
       },
       "2027": {
         "source": "https://www8.cao.go.jp/chosei/shukujitsu/syukujitsu.csv",
-        "verifiedOn": "2026-12-17"
+        "verifiedOn": "2026-12-21"
       }
     },
     "SG": {
       "2026": {
         "source": "https://www.mom.gov.sg/employment-practices/public-holidays",
-        "verifiedOn": "2026-12-17"
+        "verifiedOn": "2026-12-21"
       },
       "2027": {
         "source": "https://www.mom.gov.sg/employment-practices/public-holidays",
-        "verifiedOn": "2026-12-17"
+        "verifiedOn": "2026-12-21"
       }
     },
     "TW": {
       "2026": {
         "source": "https://raw.githubusercontent.com/ruyut/TaiwanCalendar/master/data/2026.json",
-        "verifiedOn": "2026-12-17"
+        "verifiedOn": "2026-12-21"
       },
       "2027": {
         "source": "https://raw.githubusercontent.com/ruyut/TaiwanCalendar/master/data/2027.json",
-        "verifiedOn": "2026-12-17"
+        "verifiedOn": "2026-12-21"
       }
     }
   },
   "files": {
-    "calendar.json": "92c6b0dc8af2060d330773712ea768d152cc8035e101a831739a67cb844b0872",
+    "calendar.json": "f1fb37994587800dc63cc96bcd87497bb62bff67a615b7a043c4399f83a340b1",
     "CN/2026/single.json": "6a5df117c27492261226c387bb9b96fdfa0cb0944b538cf665881095da1200b1",
     "CN/2026/double.json": "fe7665ce0d0468ba24e960b2171af73f6a7704d29fe33afe0dce5784bbe62eac",
     "CN/2027/single.json": "a8e9c34222653a7aa983f298b33ed18b00564c1d0fb099bd3bf7c181f507fe69",
